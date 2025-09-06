@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoctorCare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">DoctorCare</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-blue-500">Home</a></li>
+        <li><a href="#services" class="hover:text-blue-500">Services</a></li>
+        <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-blue-100 py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">Your Health, Our Priority</h2>
+      <p class="text-lg mb-6">Expert doctors. Compassionate care. Book your appointment today.</p>
+      <a href="#contact" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold text-center mb-10">Our Services</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg">
+          <h4 class="text-xl font-bold mb-2">General Consultation</h4>
+          <p>Comprehensive health check-ups and expert advice from certified physicians.</p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg">
+          <h4 class="text-xl font-bold mb-2">Pediatrics</h4>
+          <p>Specialized care for infants, children, and adolescents by experienced pediatricians.</p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg">
+          <h4 class="text-xl font-bold mb-2">Cardiology</h4>
+          <p>Advanced heart care and diagnostics with state-of-the-art equipment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="bg-blue-50 py-16">
+    <div class="max-w-xl mx-auto px-4">
+      <h3 class="text-3xl font-semibold text-center mb-8">Book an Appointment</h3>
+      <form id="appointmentForm" class="space-y-6">
+        <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-2 border rounded" required />
+        <input type="email" id="email" placeholder="Your Email" class="w-full px-4 py-2 border rounded" required />
+        <textarea id="message" rows="4" placeholder="Your Message" class="w-full px-4 py-2 border rounded" required></textarea>
+        <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Submit</button>
+      </form>
+      <p id="formResponse" class="mt-4 text-center text-green-600 hidden">Thank you! We'll get back to you soon.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 text-center text-sm text-gray-500">
+    &copy; 2025 DoctorCare. All rights reserved.
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('formResponse').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
